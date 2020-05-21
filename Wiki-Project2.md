@@ -28,5 +28,8 @@ filetime1() - stat의 구조체와 localtime함수를 사용하여 파일 1의 �
 
 filetime2() - stat의 구조체와 localtime함수를 사용하여 파일 2의 시간 정보를 가져오는 함수
 
+datecmp() - stat 구조체, localtime() 함수를 사용하여 두 개의 파일 수정 날짜를 비교하는 함수
+
+timecmp() - stat 구조체, localtime() 함수를 사용하여 두 개의 파일 수정 시간을 비교하는 함수
 
 
